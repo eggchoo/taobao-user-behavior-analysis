@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(python -c \":*)",
+      "Bash(source ~/.bash_profile)",
+      "Bash(R --version)",
+      "Bash(pandoc --version)",
+      "Bash(Rscript -e \"rmarkdown::pandoc_available\\(\\)\")",
+      "Bash(Rscript -e \"pkgs <- c\\(''OpenMx'',''psych'',''Hmisc'',''haven''\\); installed <- pkgs %in% rownames\\(installed.packages\\(\\)\\); data.frame\\(package=pkgs, installed=installed\\)\")",
+      "Bash(Rscript -e \"install.packages\\(''Hmisc'', repos=''https://cloud.r-project.org'', quiet=TRUE\\)\")",
+      "Bash(start:*)",
+      "Bash(Rscript -e \"rmarkdown::render\\(''p2_saturated&univariateACE.Rmd'', output_file=''p2_saturated_univariateACE.html''\\)\")",
+      "Bash(grep -oP '```\\\\{r[, ]+\\([^,}]+\\)' \"C:/Users/08042/Desktop/project1_clean/Project1_ses_anxiety.Rmd\")",
+      "Bash(Rscript -e \"rmarkdown::render\\(''''Project1_ses_anxiety.Rmd''''\\)\")",
+      "Bash(ls -la \"C:/Users/08042/Desktop/project1_clean/\"*.html)",
+      "Bash(ls -la \"C:/Users/08042/Desktop/project1_clean/\"*.docx)",
+      "Bash(sed -i 's/```{r}/```{r, error=TRUE}/g' Project1_ses_anxiety.Rmd)",
+      "Bash(sed -i 's/```{r,echo=FALSE}/```{r, echo=FALSE, error=TRUE}/g' Project1_ses_anxiety.Rmd)",
+      "Bash(sed -i 's/```{r, echo=FALSE}/```{r, echo=FALSE, error=TRUE}/g' Project1_ses_anxiety.Rmd)",
+      "Bash(sed -i 's/```{r,include=FALSE}/```{r, include=FALSE, error=TRUE}/g' Project1_ses_anxiety.Rmd)",
+      "Bash(sed -i 's/```{r, include=FALSE}/```{r, include=FALSE, error=TRUE}/g' Project1_ses_anxiety.Rmd)",
+      "Bash(cd:*)"
+    ]
+  }
+}
